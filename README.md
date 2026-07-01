@@ -230,6 +230,7 @@ Plataformas que conectan a personas afectadas con profesionales de salud mental 
 
 | Proyecto | Descripción | Estado |
 |---|---|---|
+| [Betzabesp94/refugio-mental](https://github.com/Betzabesp94/refugio-mental) | Directorio comunitario gratuito que conecta personas afectadas emocionalmente por el terremoto de Venezuela 2026 con psicólogos voluntarios. Sin intermediarios, sin costos y sin burocracia. | 🟡 En desarrollo |
 | [ocque41/psicoayuda](https://github.com/ocque41/psicoayuda) | Aplicación en español para conectar solicitudes de ayuda con psicólogos voluntarios verificados. Diseñada específicamente para hispanohablantes afectados por la crisis. | 🟢 Activo |
 
 ---
@@ -568,6 +569,7 @@ Platforms that connect affected people with mental health professionals and veri
 
 | Project | Description | Status |
 |---|---|---|
+| [Betzabesp94/refugio-mental](https://github.com/Betzabesp94/refugio-mental) | Free community directory connecting people emotionally affected by the Venezuela 2026 earthquake with volunteer psychologists. No intermediaries, no costs, no bureaucracy. | 🟡 In development |
 | [ocque41/psicoayuda](https://github.com/ocque41/psicoayuda) | Spanish-first app connecting help requests with verified volunteer psychology professionals. Specifically designed for Spanish-speaking people affected by the crisis. | 🟢 Active |
 
 ---
